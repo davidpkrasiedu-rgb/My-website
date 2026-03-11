@@ -1,0 +1,107 @@
+body {
+    background-color: bisque;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    color: black;
+    padding: 1rem 2rem;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+body{
+    background: bisque;
+}
+.features{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 40px;
+}
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(red, green, blue, alpha);
+}
+.card h2{
+    margin-bottom: 10px;
+}
+.card button{
+margin-top: 10px;
+padding: 8px 15px;
+border: none;
+background: black;
+color: white;
+border-radius: 5px;
+}
+.login-card{
+    background: white;
+    padding: 40px;
+    width:100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0, 0, 0.2);
+    text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('background.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+} 
+.signup-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.signup-card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.signup-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.signup-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.signup-card button {
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
